@@ -273,7 +273,7 @@ $DATA_DIR
 ```
 
 ### Inference and Evaluation
-Download the evaluation scripts from [provided evaluation scripts of UniLM](https://github.com/microsoft/unilm/tree/master/src/qg) and put them in qg/eval.  
+Download the evaluation scripts from [provided evaluation scripts of UniLM](https://github.com/microsoft/unilm/tree/master/unilm-v1/src/qg) and put them in qg/eval.
 Notice that the evaluation files are not complete, the rest can be downloaded from [original eval files](https://github.com/xinyadu/nqg/tree/master/qgevalcap) which are coded in python2.
 The scrpits of inference and evaluation are as follows:
 ```
